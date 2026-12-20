@@ -3,7 +3,7 @@
 `confident-trace` instruments common SDKs and frameworks automatically once
 `init()` runs (called for you by `setup_tracing()` / `setupTracing()`). The
 table covers the frameworks we see most. For anything else, see the
-[confident-trace README](https://github.com/confident-ai/confident-trace).
+[confident-trace README](https://github.com/confident-ai/deepeval-trace).
 
 ## Python
 

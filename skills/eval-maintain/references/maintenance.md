@@ -6,7 +6,7 @@ Use the existing test system. Separate fast code checks from paid judge runs. Pi
 
 Never expose secrets to arbitrary pull-request code. Follow the CI provider's trusted-execution model. Do not use a privileged pull-request workflow to execute untrusted changes merely to obtain model credentials. Missing credentials should produce a clearly skipped/incomplete evaluation according to policy, not a fake success.
 
-For managed users inspect [Confident Actions](https://github.com/confident-ai/confident-actions) and use the supported eval gate setup. Verify the generated `confident_eval.py` callback invokes the real application and the gate submits the intended outputs against a pinned dataset. Risk scanning is separate scope.
+For managed users inspect [Confident Actions](https://github.com/confident-ai/deepeval-actions) and use the supported eval gate setup. Verify the generated `confident_eval.py` callback invokes the real application and the gate submits the intended outputs against a pinned dataset. Risk scanning is separate scope.
 
 ## Production
 
