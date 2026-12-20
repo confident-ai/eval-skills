@@ -44,13 +44,13 @@ A prototype that cannot run yet can produce scenarios and an eval specification.
 Install the suite with the Skills CLI:
 
 ```bash
-npx skills add https://github.com/confident-ai/codex-eval-skills
+npx skills add https://github.com/confident-ai/eval-skills
 ```
 
 Claude Code users can also install the repository as a plugin:
 
 ```text
-/plugin marketplace add confident-ai/codex-eval-skills
+/plugin marketplace add confident-ai/eval-skills
 /plugin install eval-skills@eval-skills
 ```
 

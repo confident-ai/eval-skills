@@ -76,7 +76,7 @@ def validate(require_artwork=True):
     for rel in ('.claude-plugin/plugin.json','.codex-plugin/plugin.json','.cursor-plugin/plugin.json'):
         manifest=json.loads((ROOT/rel).read_text())
         check(manifest['name']=='eval-skills', f'{rel}: unexpected plugin name')
-        check(manifest['repository']=='https://github.com/confident-ai/codex-eval-skills', f'{rel}: stale repository URL')
+        check(manifest['repository']=='https://github.com/confident-ai/eval-skills', f'{rel}: stale repository URL')
         check(manifest['skills']=='./skills/', f'{rel}: wrong skills directory')
     check(set(EXTRA)=={p.name for p in (ROOT/'skills').iterdir() if p.is_dir()}, 'Unexpected public skills')
     readme=(ROOT/'README.md').read_text()

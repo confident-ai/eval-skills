@@ -7,8 +7,8 @@
     "name": "Confident AI",
     "email": "open-source@confident-ai.com"
   },
-  "homepage": "https://github.com/confident-ai/codex-eval-skills",
-  "repository": "https://github.com/confident-ai/codex-eval-skills",
+  "homepage": "https://github.com/confident-ai/eval-skills",
+  "repository": "https://github.com/confident-ai/eval-skills",
   "license": "Apache-2.0",
   "keywords": [
     "evals",
